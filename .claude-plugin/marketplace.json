@@ -1,0 +1,14 @@
+{
+  "name": "rush-local",
+  "owner": {
+    "name": "zianc"
+  },
+  "description": "Timed tasks for Claude Code: finish by a deadline, or write a report of what is done and left.",
+  "plugins": [
+    {
+      "name": "rush",
+      "source": "./",
+      "description": "/rush <time> <task>: timed task. Stops when done; at time-up writes a report."
+    }
+  ]
+}

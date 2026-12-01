@@ -1,0 +1,7 @@
+{
+  "name": "rush",
+  "version": "0.1.0",
+  "description": "/rush <time> <task>: timed task per chat. Adds time left to each message and tool round. At the deadline it stops the model and asks for a report of what is done and left.",
+  "license": "GPL-3.0-only",
+  "author": {"name": "zianc"}
+}
